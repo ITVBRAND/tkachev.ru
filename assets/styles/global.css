@@ -1,0 +1,46 @@
+@import url(./normalize.css);
+@import url(./color.css);
+@import url(../fonts/stylesheet.css);
+@import url(./fonts.css);
+
+.btn {
+    text-decoration: none;
+    outline: none;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.btn-primary {
+    padding: calc(13 / 1440 * 100vw) calc(30 / 1440 * 100vw);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--clr-white);
+    border-radius: calc(12 / 1440 * 100vw);
+    border: 1px solid var(--clr-black-50);
+    background-color: var(--clr-purple);
+
+    transition: .3s ease-in-out;
+}
+
+.btn-primary:hover {
+    background-color: var(--clr-purple-hover);
+}
+
+.btn-primary:active {
+    background-color: var(--clr-purple-active);
+}
+
+.carousel-list {
+    display: flex;
+    gap: 10px;
+    will-change: transform;
+}
+
+/* Анимация включается/выключается через класс */
+.carousel-list.animate {
+    transition: transform 0.5s ease;
+}

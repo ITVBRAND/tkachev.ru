@@ -1,0 +1,47 @@
+:root {
+
+    /*brand-colors-start*/
+
+    --clr-white: #FFFFFF;
+    --clr-white-50: #FFFFFF05;
+    --clr-gray: #868686;
+    --clr-gray-50: #999999;
+    --clr-black: #050505;
+    --clr-black-50: #101010;
+    --clr-black-100: #191919;
+    --clr-black-200: #282828;
+    --clr-purple: #916CE7;
+    --clr-purple-hover: #6736c4;
+    --clr-purple-active: #4100bb;
+
+    /*brand-colors-end*/
+
+}
+
+.white {
+    color: var(--clr-white);
+}
+
+.white-50 {
+    color: var(--clr-white-50);
+}
+
+.gray {
+    color: var(--clr-gray);
+}
+
+.gray-50 {
+    color: var(--clr-gray-50);
+}
+
+.black {
+    color: var(--clr-black);
+}
+
+.black-50 {
+    color: var(--clr-black-50);
+}
+
+.purple {
+    color: var(--clr-purple);
+}

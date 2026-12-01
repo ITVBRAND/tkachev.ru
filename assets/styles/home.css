@@ -1,0 +1,297 @@
+/*Home page*/
+
+.home-container {
+    padding: calc(30 / 1440 * 100vw);
+    background-color: var(--clr-black);
+}
+
+.box {
+    color: var(--clr-white);
+    border: 1px solid var(--clr-white-50);
+    border-radius: calc(20 / 1440 * 100vw);
+    background-color: var(--clr-black-50);
+}
+
+.box-subtitle {
+    display: flex;
+    flex-direction: row;
+    gap: calc(8 / 1440 * 100vw);
+    align-items: center;
+    justify-content: center;
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    /* grid-template-rows: repeat(9, 1fr); */
+    grid-column-gap: 12px;
+    grid-row-gap: 12px;
+}
+    
+.grid-item-stack { grid-area: 1 / 1 / 4 / 4; }
+.grid-item-project { grid-area: 4 / 1 / 7 / 4; }
+.grid-item-services { grid-area: 7 / 1 / 10 / 4; }
+.grid-item-profile { grid-area: 1 / 4 / 7 / 8; }
+.grid-item-clients { grid-area: 7 / 4 / 10 / 8; }
+.grid-item-testimonials { grid-area: 1 / 8 / 6 / 11; }
+.grid-item-follow { grid-area: 6 / 8 / 10 / 10; }
+.grid-item-work { grid-area: 1 / 11 / 6 / 13; }
+.grid-item-blog { grid-area: 6 / 10 / 10 / 13; }
+
+/*Home page*/
+
+/*Stack container*/
+
+.stack-container {
+    padding: calc(20 / 1440 * 100vw);
+
+    display: flex;
+    flex-direction: column;
+    gap: calc(30 / 1440 * 100vw);
+}
+
+.stack-header {
+    display: flex;
+    flex-direction: column;
+    gap: calc(6 / 1440 * 100vw);
+    align-items: center;
+    justify-content: center;
+}
+
+.stack-header__title {
+    margin: 0;
+}
+
+.lucide {
+    stroke: var(--clr-purple);
+}
+
+.stack-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: calc(8 / 1440 * 100vw);
+}
+
+.stack-item {
+    padding: calc(7 / 1440 * 100vw);
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: calc(6 / 1440 * 100vw);
+
+    border-radius: calc(12 / 1440 * 100vw);
+    background-color: var(--clr-black-100);
+}
+
+.stack-item__icon {
+    width: calc(35 / 1440 * 100vw);
+    height: calc(35 / 1440 * 100vw);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: calc(6 / 1440 * 100vw);
+    background-color: var(--clr-black-200);
+}
+
+.stack-item__title {
+    margin: 0;
+}
+
+/*Stack container*/
+
+/*Project container*/
+
+.project-container {
+    display: flex;
+    flex-direction: column;
+    gap: calc(30 / 1440 * 100vw);
+}
+
+.project-header {
+    padding: calc(20 / 1440 * 100vw) calc(20 / 1440 * 100vw) 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: calc(6 / 1440 * 100vw);
+    align-items: center;
+    justify-content: center;
+}
+
+.project-header__subtitle {
+
+}
+
+.project-header__title {
+    margin: 0;
+}
+
+.project-carousel {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.project-carousel::after {
+    content: '';
+
+    position: absolute;
+    top: 0;
+    right: calc(-2 / 1440 * 100vw);
+
+    width: 50px;
+    height: 100%;
+    
+    background: linear-gradient(to left, var(--clr-black-50), transparent);
+    z-index: 1;
+}
+
+.project-carousel::before {
+    content: '';
+
+    position: absolute;
+    top: 0;
+    left: calc(-2 / 1440 * 100vw);
+
+    width: 50px;
+    height: 100%;
+    
+    background: linear-gradient(to right, var(--clr-black-50), transparent);
+    z-index: 1;
+}
+
+.project-item {
+    flex: 0 0 auto;
+    width: calc((100% - 40px) / 3); /* 3 карточки в ряд */
+}
+
+.project-item__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.project-btn {
+    position: absolute;
+    left: 50%;
+    bottom: calc(10 / 1440 * 100vw);
+    transform: translateX(-50%);
+
+    text-wrap: nowrap;
+
+    opacity: 0;
+    transition: opacity .3s ease-in-out, background-color .3s ease-in-out;
+}
+
+.project-carousel:hover .project-btn {
+    opacity: 1;
+}
+
+/*Project container*/
+
+/*Services container*/
+
+.services-container {
+    position: relative;
+}
+
+.services-header {
+
+}
+
+.project-header__subtitle {
+
+}
+
+.project-header__title {
+
+}
+
+.services-carousel {
+
+}
+
+.carousel-list.reverse {
+
+}
+
+.services-item {
+
+}
+
+.services-item__icon {
+
+}
+
+.services-item__title {
+
+}
+
+.services-btn {
+    position: absolute;
+    left: 50%;
+    bottom: calc(10 / 1440 * 100vw);
+    transform: translateX(-50%);
+
+    text-wrap: nowrap;
+
+    opacity: 0;
+    transition: opacity .3s ease-in-out, background-color .3s ease-in-out;
+}
+
+.services-container:hover .services-btn {
+    opacity: 1;
+}
+
+/*Services container*/
+
+/*Profile container*/
+
+.profile-container {
+
+}
+
+/*Profile container*/
+
+/*Clients container*/
+
+.clients-container {
+
+}
+
+/*Clients container*/
+
+/*Testimonials container*/
+
+.testimonials-container {
+
+}
+
+/*Testimonials container*/
+
+/*Follow container*/
+
+.follow-container {
+
+}
+
+/*Follow container*/
+
+/*Work container*/
+
+.work-container {
+
+}
+
+/*Work container*/
+
+/*Blog container*/
+
+.blog-container {
+
+}
+
+/*Blog container*/
