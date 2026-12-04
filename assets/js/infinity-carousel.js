@@ -2,12 +2,12 @@ function initCarousel(root, { speed = 40 } = {}) {
     const track = root.querySelector('.carousel-list');
     const items = [...track.children];
     const count = items.length;
+    if (!count) return;
 
-    // Клонируем весь набор для бесшовности
     items.forEach(item => track.appendChild(item.cloneNode(true)));
 
-    let x = 0;        // текущий сдвиг
-    let setWidth = 0; // ширина одного набора слайдов (с gap)
+    let x = 0;
+    let setWidth = 0;
     let last = 0;
 
     function measure() {
@@ -17,14 +17,20 @@ function initCarousel(root, { speed = 40 } = {}) {
     }
 
     function loop(t) {
+        if (!setWidth) {
+            measure();
+            requestAnimationFrame(loop);
+            return;
+        }
+
         if (!last) last = t;
-        const dt = (t - last) / 1000; // секунды
+        let dt = (t - last) / 1000;
         last = t;
+        if (dt > 0.1) dt = 0.1;
 
-        x -= speed * dt; // speed — px/сек, минус = влево
+        x -= speed * dt;
 
-        // Как только уехали на ширину набора — мгновенный сброс
-        if (-x >= setWidth) x += setWidth;
+        while (-x >= setWidth) x += setWidth;
 
         track.style.transform = `translateX(${x}px)`;
         requestAnimationFrame(loop);
